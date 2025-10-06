@@ -20,8 +20,8 @@ Initialisation :
 
 ## Front-end
     - Point d'entrée App.js utilisant React-Router pour la redirection vers les différentes pages de l'application en fonction des interactions utilisateur
-    - Interfaçage en "composants" fonctionnels React. Les pages sont des fonctions qui gèrent la logique métier et retournent du JSX dans lequel est imbriquée les données traitées dans les fonctions (ou celles passées en props, mais ce n'est pas le cas ici)
-    - Des fonctions services appelées par les composants pour gérer la communication avec l'API et les requêtes HTTP correspondantes avec la librairie Axios
+    - Interfaçage en "composants" fonctionnels React. Les pages sont des fonctions qui gèrent la logique métier et retournent du JSX dans lequel est imbriquée les données traitées dans les fonctions (ou celles passées en props, mais ce n'est pas le cas ici). Elles-mêmes sont faites de composants, ici importés de materialUI, mais qui peuvent être définis directement dans le code (comme c'est ici le cas pour la div "centeredSpinner" dans "EmployeeForm", qui crée un layout pour ses composants enfants à l'aide de la props children)
+    - Des fonctions services appelées par les composants au moment où ils sont "montés" (via useEffect) pour gérer la communication avec l'API et les requêtes HTTP correspondantes avec la librairie Axios
 
 ## Dockerisation/Déploiement
 

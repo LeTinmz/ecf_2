@@ -29,7 +29,7 @@ Vous intervenez en tant qu'intégratrice ou intégrateur front-end au sein d'une
 
 ## Modalités de rendu
 - Dépôt Git accessible.
-- README mis à jour (ce fichier) servant d'énoncé officiel pour l'ECF.
+- README mis à jour (ce fichier) servant d'énoncé officiel pour l'ECF. (cf architecture.md)
 
 ## Conseils
 - Commencez par prendre en main l'existant : inventaire des scripts `package.json`, des modules Maven, et des services déjà déclarés dans `docker-compose.yml`.
