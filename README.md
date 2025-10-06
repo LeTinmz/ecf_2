@@ -37,3 +37,6 @@ Vous intervenez en tant qu'intégratrice ou intégrateur front-end au sein d'une
 
 
 Bon courage !
+
+## NB 
+   - J'ai configuré mes variables de Base de données en dur dans application.properties. Ce n'est, je le sais, pas idéal (très loin de là), mais il y a avait un problème dû à cela  au lancement du back-end. Et ayant déjà passé une heure au préalable à régler les problèmes de SDK/JVM car le projet refusait de s'initialiser (java.lang.ExceptionInInitializerError), j'avoue avoir opté pour cette option de facilité. 
